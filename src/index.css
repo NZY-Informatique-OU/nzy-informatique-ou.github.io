@@ -24,6 +24,15 @@ body {
   min-height: 100vh;
 }
 
+/* ---------- Links ---------- */
+.site-main a {
+  text-decoration: none;
+}
+
+.site-main a:not(.contact-mail):hover {
+  text-decoration: underline;
+}
+
 /* ---------- Shell ---------- */
 .site-shell {
   min-height: 100vh;
@@ -443,6 +452,40 @@ body {
 
 .legal-list dd {
   margin: 0.15rem 0 0.4rem;
+}
+
+.copy-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.55rem;
+  height: 1.55rem;
+  margin-inline-start: 0.4rem;
+  padding: 0;
+  border: 1px solid #dfe3ee;
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--nzy-cyan);
+  font-size: 0.78rem;
+  line-height: 1;
+  cursor: pointer;
+  vertical-align: middle;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.copy-button:hover {
+  color: var(--nzy-navy);
+  border-color: var(--nzy-cyan);
+}
+
+.copy-button:focus-visible {
+  outline: 2px solid var(--nzy-cyan);
+  outline-offset: 1px;
+}
+
+.copy-button--copied {
+  color: #3e8e5a;
+  border-color: #3e8e5a;
 }
 
 /* ---------- Footer ---------- */
