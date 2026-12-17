@@ -65,18 +65,12 @@ function AboutPage() {
             <dt>{t.about.legalAddress}</dt>
             <dd>
               {ADDRESS_STREET}
-              <CopyButton value={ADDRESS_STREET} />
-              <br />
-              {ADDRESS_DISTRICT}
+              <CopyButton value={ADDRESS_STREET} />, {ADDRESS_DISTRICT}
               <CopyButton value={ADDRESS_DISTRICT} />
               <br />
               {ADDRESS_POSTCODE}
-              <CopyButton value={ADDRESS_POSTCODE} />
-              <br />
-              {t.about.legalAddressCity}
-              <CopyButton value={t.about.legalAddressCity} />
-              <br />
-              {t.about.legalAddressCountry}
+              <CopyButton value={ADDRESS_POSTCODE} /> {t.about.legalAddressCity}
+              <CopyButton value={t.about.legalAddressCity} />, {t.about.legalAddressCountry}
               <CopyButton value={t.about.legalAddressCountry} />
             </dd>
             <Divider />

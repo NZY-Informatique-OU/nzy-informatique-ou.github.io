@@ -402,7 +402,7 @@ body {
 /* ---------- About ---------- */
 .about-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(430px, 1fr);
   gap: 1.5rem;
   align-items: start;
 }
